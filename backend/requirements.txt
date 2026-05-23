@@ -1,6 +1,7 @@
-Flask
-flask-cors
-flask-sqlalchemy
-akshare
-pandas
-requests
+Flask>=3.0
+flask-cors>=6.0
+flask-sqlalchemy>=3.0
+akshare>=1.14
+pandas>=2.0
+requests>=2.30
+gunicorn>=22.0

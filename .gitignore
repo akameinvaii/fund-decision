@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+backend/static/
+backend/settings.json
+backend/fund_decision.db
+node_modules/
+.vite/
+*.log

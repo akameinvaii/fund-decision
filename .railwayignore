@@ -1,0 +1,12 @@
+node_modules
+.vite
+__pycache__
+*.pyc
+.git
+.gitignore
+.vscode
+backend/static
+backend/fund_decision.db
+backend/settings.json
+*.log
+.DS_Store

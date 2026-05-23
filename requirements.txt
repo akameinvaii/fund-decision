@@ -4,3 +4,4 @@ flask-sqlalchemy>=3.0
 requests>=2.30
 pandas>=2.0
 akshare>=1.14
+gunicorn>=22.0
